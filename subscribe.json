@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "name": "MuTV 主仓",
+      "url": "./main.json"
+    },
+    {
+      "name": "MuTV 备用仓",
+      "url": "./backup.json"
+    }
+  ]
+}
